@@ -27,9 +27,9 @@ IMEM Access protocol (over TCP / SSL) is a binary protocol exchanging serialized
 
 ##### `IMEM-Response` PDU (encoded vy IMEM server and send to IMEM clients)
 ```erlang
-% +-----------------+----------------------------------+
+% +-----------------+-----------------------------------+
 % | Length (32 bit) | Response Payload of size 'Length' |
-% +-----------------+----------------------------------+
+% +-----------------+-----------------------------------+
 % 
 % Response Payload : _any erlang term_
 <<Length:32, (term_to_binary(Resp :: any()))/binary>>
