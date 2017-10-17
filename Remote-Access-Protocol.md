@@ -44,3 +44,5 @@ IMEM Access protocol (over TCP / SSL) is a binary protocol exchanging serialized
 1. Strip off 4 bytes of length header and read rest of "length" bytes (PDU) from received bytes
 1. Save trailing bytes into buffer
 1. Convert (decode) the Binary PDU to erlang term (`erlang:binary_to_term/1`)
+
+[NEXT : Authentication](https://github.com/K2InformaticsGmbH/imem/wiki/Authentication)
