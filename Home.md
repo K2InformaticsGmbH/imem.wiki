@@ -6,3 +6,4 @@
 
 # Miscellaneous
 1. [Configuration Encryption-and-Referencing](https://github.com/K2InformaticsGmbH/imem/wiki/ddConfig-Encryption-and-Referencing)
+1. [Changing table partition time](https://github.com/K2InformaticsGmbH/imem/wiki/Changing-table-partition-time)
