@@ -3,7 +3,7 @@
 ![GitHub](https://img.shields.io/github/license/K2InformaticsGmbH/imem.svg)
 ![GitHub release](https://img.shields.io/github/release/K2InformaticsGmbH/imem.svg)
 ![GitHub Release Date](https://img.shields.io/github/release-date/K2InformaticsGmbH/imem.svg)
-![GitHub commits since latest release](https://img.shields.io/github/commits-since/K2InformaticsGmbH/imem/3.3.0.svg)
+![GitHub commits since latest release](https://img.shields.io/github/commits-since/K2InformaticsGmbH/imem/3.3.1.svg)
 
 # IMEM Remote Access
 1. [Remote Access Protocol](https://github.com/K2InformaticsGmbH/imem/wiki/Remote-Access-Protocol)
